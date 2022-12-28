@@ -44,6 +44,6 @@ New labels or old labels recently changed (which would break translations anyway
 
 La traduction de darktable comporte des bizarreries incompréhensibles pour quiconque utilise un ordinateur de bureau depuis plus de 10 ans. Voici une liste rapide des erreurs à corriger:
 
-* "set" est traduit "positionné" mais sa traduction correcte est "réglé". C'est illogique car "settings" est correctement traduit "réglages".
+* "set" est traduit "positionné" mais sa traduction correcte est "réglé". C'est illogique car "settings" est correctement traduit "réglages". Dans Ansel, on ne positionne que des masques (ou leurs nœuds de contrôle) dans le plan 2D. Le reste, ce sont des réglages.
 * "reset" est traduit "repositionné" mais sa traduction correcte est "réinitialiser".
 * En anglais, un grand nombre de verbes ont la même graphie pour leur infinitif et leur participe-passé, voire même existent comme substantif ("set", dans l'exemple ci-dessus, peut être traduit "réglé" ou "régler" ou comme "ensemble" sous sa forme substantivée). Si une action (pas encore effectuée) est requise, l'infinitif doit être utilisé en français. Si une action est déjà effectuée, c'est le participe-passé qui doit être employé. Les choses se corsent pour les substantifs car l'anglais ne requiert pas toujours de déterminant devant, il faut donc le déduire du contexte. À surveiller : "click" (cliquer ou clic), "type" (type ou entrer/taper), etc.
