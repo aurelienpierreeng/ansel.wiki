@@ -35,6 +35,8 @@ The collection might filter images based on user-editable properties, like ratin
 
 Since a collection is ultimately just an ordered list of `imgid`, in `dt_collection_update()` we also create the `GList *id_list` as a member of the `struct dt_collection_t`. From there, no further SQL messup is required in the GUI code, except to grab further data linked to an image from the database (and deal with ugly image groups… See below)
 
+__Collections are a MODEL in the view-model-controller scheme, they should only deal with information and contain no Gtk/GUI code__.
+
 ## Groups
 
 Groups allow to define "sibling" images that can be collapsed or expanded in GUI. They are referenced by a unique ID in database. When collapsing/expanding, the ID of the current group is remembered at the app level and stored into `darktable.gui->expanded_group_id`. To reset it, it is set to `-1`.
