@@ -94,7 +94,7 @@ The nature of the issues is handled with labels. We have:
 
 ## Priority are relative
 
-See <https://www.youtube.com/watch?v=8fnfeuoh4s8>. Having to repair the car in order to change the light-bulb is a great metaphor of doing code on a 12 years-old software having hundreds of thousands of lines of code written by people who didn't talk to each other and didn't document their changes.
+See <https://www.youtube.com/watch?v=8fnfeuoh4s8>. Having to repair the car in order to change the light-bulb is a great metaphor of doing code on a 12 years-old software having hundreds of thousands of lines of code written by people who didn't talk to each other and didn't document their changes. Fixing the car is not top-priority until it becomes the pre-requisite to fix the high-priority light.
 
 ## Your triager job
 
