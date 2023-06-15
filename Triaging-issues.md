@@ -106,9 +106,12 @@ The trade-off is to have triagers help prioritize obvious issues so developers o
 2. for issues you understand:
    - assign a priority label if you can,
    - assign a nature label if you can,
-   - assign a milestone if you can.
+   - assign a milestone if you can,
+   - immediately close the issue if it is invalid or duplicate.
 3. for issues you don't understand:
    - try asking more questions to the author,
    - ensure authors fill all relevant info (OS, hardware, reproducing steps for bugs),
 4. it's better if you do nothing than if you do it wrong: issues without labels are easier to spot than issues with wrong labels.
-5. don't hesitate to call-in video meetings: better sit together for 30 min to have a productive chat than exchange endless threads of useless messages.
+5. don't hesitate to call-in video meetings: better sit together for 30 min to have a productive chat and adjust decisions than exchange endless threads of useless messages.
+
+Thank you !
