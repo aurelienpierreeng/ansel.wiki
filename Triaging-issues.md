@@ -3,7 +3,7 @@ This page is written for people helping triaging issues on the issue Github trac
 ## Preamble
 
 - Any project has limited resources, the difference between projects will be the threshold. 
-- Any project should have clear goals. For Ansel, it is to manage, edit and export collections of RAW images on a desktop computer by an end-user who is not a CLI user.
+- Any project should have clear goals. For Ansel, it is to manage, edit and export collections of RAW images on a desktop computer by an end-user who is not a CLI user but puts visual image quality above all else.
 - Any project has overhead, that is actions requested to meet the goals, although they are not directly the goal and therefore should stay minimal. For Ansel, it is the maintenance of the website, documentation, servers, nightly-built packages, code cleanups, debugging, regression tests, cross-OS support, issues triaging, etc.
 - Goals and overhead should be expressed in terms of __tasks__ to perform in order to __solve problems__ (issues),
 - because of resource limitation, tasks have to be ordered depending on their priority. 
