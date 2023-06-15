@@ -10,7 +10,7 @@ This page is written for people helping triaging issues on the issue Github trac
 
 The following document aims at defining this priority.
 
-Ansel was forked on Darktable because Darktable has no clear goal, no priority management, and the overhead is increasing every year, which is the trademark of burn-out factories.
+Ansel was forked on Darktable because Darktable has no clear goal, no priority management, and the overhead is increasing every year, which is the trademark of burn-out factories and is unsustainable mid-term.
 
 ## Defining good issues
 
