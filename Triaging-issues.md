@@ -50,7 +50,7 @@ There is no definitive rule here, so you will have to use your best judgment, bu
 - something that prevents the software from working at all (crash, corrupted output files, loss of data) is critical enough to take precedence over improvements and more cosmetic fixes,
 - something that impacts a large number of users and where no work-around can be found will take precedence too.
 
-On the contrary, anything impacting a small number of users, or niche/secondary features, or minor annoyances that have work-arounds, are not critical enough to justify disrupting the schedule. Those will be added on top of the queue.
+On the contrary, anything impacting a small number of users, or niche/secondary features, or minor annoyances that have work-arounds, are not critical enough to justify disrupting the schedule. Those will be added on the queue in a first-in/first-out way.
 
 Ansel has 4 levels of priorities, set as issue tags:
 
